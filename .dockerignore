@@ -1,0 +1,13 @@
+# в образ бэкенда не кладём лишнее
+.venv
+__pycache__
+**/__pycache__
+.git
+.gitignore
+notebooks
+samples
+README.md
+DEPLOY.md
+.DS_Store
+*.ipynb
+.python-version
